@@ -11,4 +11,4 @@ def test_version():
     client = flask_app.test_client()
     res = client.get("/version")
     assert res.status_code == 200
-    assert res.get_json() == {"version": "9.9.9"}
+    assert res.get_json() == {"version": "1.0.0"}
