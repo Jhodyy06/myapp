@@ -9,3 +9,7 @@ def index():
 @app.route("/health")
 def health():
     return jsonify(status="ok")
+
+@app.route("/version")
+def version():
+    return {"version": "1.0.0"}
